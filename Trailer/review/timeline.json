@@ -1,0 +1,279 @@
+{
+ "fps": 30,
+ "total": 2736,
+ "shots": [
+  {
+   "id": "P1_summit_dark",
+   "scene": "Stage3_YiPeng",
+   "start": 0,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "ATOP MOUNT MERU",
+    "THE SACRED LAMP HAS GONE DARK"
+   ]
+  },
+  {
+   "id": "P2_pond_shadow",
+   "scene": "Stage1_LotusDawn",
+   "start": 144,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "AND HIMMAPAN FELL INTO SHADOW"
+   ]
+  },
+  {
+   "id": "P3_orb_ignite",
+   "scene": "Titles",
+   "start": 288,
+   "length": 72,
+   "speed": 1.0,
+   "captions": [
+    "ONE LIGHT REMAINS"
+   ]
+  },
+  {
+   "id": "T1_logo",
+   "scene": "Titles",
+   "start": 360,
+   "length": 144,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A1_dawn_crane",
+   "scene": "Stage1_LotusDawn",
+   "start": 504,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "C H A P T E R   I",
+    "LOTUS DAWN"
+   ]
+  },
+  {
+   "id": "A2_pier_roll",
+   "scene": "Stage1_LotusDawn",
+   "start": 648,
+   "length": 72,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A3_pad_jumps",
+   "scene": "Stage1_LotusDawn",
+   "start": 720,
+   "length": 72,
+   "speed": 0.5,
+   "captions": []
+  },
+  {
+   "id": "A4_gong_bridge",
+   "scene": "Stage1_LotusDawn",
+   "start": 792,
+   "length": 72,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A5a_jewel_blue",
+   "scene": "Stage1_LotusDawn",
+   "start": 864,
+   "length": 36,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A5b_jewel_green",
+   "scene": "Stage1_LotusDawn",
+   "start": 900,
+   "length": 36,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A5c_jewel_pink",
+   "scene": "Stage1_LotusDawn",
+   "start": 936,
+   "length": 36,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A5d_gate_seals",
+   "scene": "Stage1_LotusDawn",
+   "start": 972,
+   "length": 36,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "A6_altar_ignite",
+   "scene": "Stage1_LotusDawn",
+   "start": 1008,
+   "length": 72,
+   "speed": 1.0,
+   "captions": [
+    "ROLL THROUGH A MYTHIC LAND"
+   ]
+  },
+  {
+   "id": "B1_river_wide",
+   "scene": "Stage2_NagaRiver",
+   "start": 1080,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "C H A P T E R   I I",
+    "NAGA RIVER"
+   ]
+  },
+  {
+   "id": "B2_wind_vent",
+   "scene": "Stage2_NagaRiver",
+   "start": 1224,
+   "length": 72,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "B3_stone_floodgate",
+   "scene": "Stage2_NagaRiver",
+   "start": 1296,
+   "length": 144,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "B4_fireballs",
+   "scene": "Stage2_NagaRiver",
+   "start": 1440,
+   "length": 72,
+   "speed": 0.5,
+   "captions": []
+  },
+  {
+   "id": "B5_royal_barge",
+   "scene": "Stage2_NagaRiver",
+   "start": 1512,
+   "length": 72,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "B6_naga_bridge",
+   "scene": "Stage2_NagaRiver",
+   "start": 1584,
+   "length": 72,
+   "speed": 1.0,
+   "captions": [
+    "WAKE THE GUARDIANS OF THE RIVER"
+   ]
+  },
+  {
+   "id": "C1_lantern_sky",
+   "scene": "Stage3_YiPeng",
+   "start": 1656,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "C H A P T E R   I I I",
+    "YI PENG SKY TEMPLE"
+   ]
+  },
+  {
+   "id": "C2a_path_reveal",
+   "scene": "Stage3_YiPeng",
+   "start": 1800,
+   "length": 36,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "C2b_path_walk",
+   "scene": "Stage3_YiPeng",
+   "start": 1836,
+   "length": 36,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "C3_three_lanterns",
+   "scene": "Stage3_YiPeng",
+   "start": 1872,
+   "length": 72,
+   "speed": 2.0,
+   "captions": []
+  },
+  {
+   "id": "C4_kala_gong",
+   "scene": "Stage3_YiPeng",
+   "start": 1944,
+   "length": 72,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "C5_naga_well",
+   "scene": "Stage3_YiPeng",
+   "start": 2016,
+   "length": 72,
+   "speed": 0.5,
+   "captions": []
+  },
+  {
+   "id": "C6_bell_doors",
+   "scene": "Stage3_YiPeng",
+   "start": 2088,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "SOLVE THE PUZZLES OF THE SKY"
+   ]
+  },
+  {
+   "id": "D1_summit_ascent",
+   "scene": "Stage3_YiPeng",
+   "start": 2232,
+   "length": 72,
+   "speed": 0.5,
+   "captions": []
+  },
+  {
+   "id": "D2_prateep_lit",
+   "scene": "Stage3_YiPeng",
+   "start": 2304,
+   "length": 72,
+   "speed": 1.0,
+   "captions": []
+  },
+  {
+   "id": "E1_dawn",
+   "scene": "Ending",
+   "start": 2376,
+   "length": 144,
+   "speed": 1.0,
+   "captions": [
+    "BRING BACK THE LIGHT"
+   ]
+  },
+  {
+   "id": "E2_end_card",
+   "scene": "Titles",
+   "start": 2520,
+   "length": 216,
+   "speed": 1.0,
+   "captions": [
+    "A PUZZLE GAME MADE WITH UNITY AND BLENDER",
+    "D E V E L O P E D   B Y",
+    "PHATHANASAN PHOEMTHONGCHOOCHAI",
+    "JIRASIT WONGTHUMCHAI",
+    "CHANPUM MEECHOONUK",
+    "PADASAI KANPOCHA",
+    "RATTHAPHUM RATRIWANG",
+    "W I N D O W S"
+   ]
+  }
+ ]
+}

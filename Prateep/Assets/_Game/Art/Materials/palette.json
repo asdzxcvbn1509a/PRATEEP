@@ -1,0 +1,282 @@
+{
+ "_note": "Shared palette. Blender material slots use these names; Unity's MaterialLibrary builds URP materials with the same names and remaps FBX slots to them. Colours are sRGB hex.",
+ "materials": [
+  {
+   "name": "Stone",
+   "color": "#E9DCC4",
+   "smooth": 0.25
+  },
+  {
+   "name": "StoneDark",
+   "color": "#B7A486",
+   "smooth": 0.2
+  },
+  {
+   "name": "StoneGrey",
+   "color": "#8F8A84",
+   "smooth": 0.15
+  },
+  {
+   "name": "StoneNight",
+   "color": "#5E6489",
+   "smooth": 0.2
+  },
+  {
+   "name": "Rock",
+   "color": "#7A6B5E",
+   "smooth": 0.1
+  },
+  {
+   "name": "Earth",
+   "color": "#8A6648",
+   "smooth": 0.05
+  },
+  {
+   "name": "Grass",
+   "color": "#86C06E",
+   "smooth": 0.1
+  },
+  {
+   "name": "GrassDark",
+   "color": "#4E9659",
+   "smooth": 0.1
+  },
+  {
+   "name": "Leaf",
+   "color": "#4C9A63",
+   "smooth": 0.2
+  },
+  {
+   "name": "LeafLight",
+   "color": "#93CB76",
+   "smooth": 0.2
+  },
+  {
+   "name": "Bamboo",
+   "color": "#AFC86A",
+   "smooth": 0.35
+  },
+  {
+   "name": "LotusPink",
+   "color": "#F09AB6",
+   "smooth": 0.35
+  },
+  {
+   "name": "LotusWhite",
+   "color": "#FCEBF1",
+   "smooth": 0.35
+  },
+  {
+   "name": "LotusPad",
+   "color": "#4E9E68",
+   "smooth": 0.45
+  },
+  {
+   "name": "Frangipani",
+   "color": "#FFF6DE",
+   "smooth": 0.3
+  },
+  {
+   "name": "Gold",
+   "color": "#E5B03E",
+   "metal": 0.9,
+   "smooth": 0.62
+  },
+  {
+   "name": "GoldDark",
+   "color": "#B07F2A",
+   "metal": 0.85,
+   "smooth": 0.5
+  },
+  {
+   "name": "Bronze",
+   "color": "#9A6634",
+   "metal": 0.85,
+   "smooth": 0.55
+  },
+  {
+   "name": "RedLacquer",
+   "color": "#A4262C",
+   "smooth": 0.55
+  },
+  {
+   "name": "RoofOrange",
+   "color": "#D8622C",
+   "smooth": 0.4
+  },
+  {
+   "name": "RoofGreen",
+   "color": "#2E7C5A",
+   "smooth": 0.4
+  },
+  {
+   "name": "RoofBlue",
+   "color": "#2D4C8A",
+   "smooth": 0.4
+  },
+  {
+   "name": "White",
+   "color": "#F3EEE4",
+   "smooth": 0.3
+  },
+  {
+   "name": "Wood",
+   "color": "#C99160",
+   "smooth": 0.3,
+   "texture": "Assets/Downloads/Session3/Textures/WoodTexture.png",
+   "tiling": 0.5
+  },
+  {
+   "name": "WoodDark",
+   "color": "#6B442A",
+   "smooth": 0.25
+  },
+  {
+   "name": "Naga",
+   "color": "#2F8F5C",
+   "metal": 0.25,
+   "smooth": 0.6
+  },
+  {
+   "name": "NagaBelly",
+   "color": "#D9B24C",
+   "metal": 0.4,
+   "smooth": 0.55
+  },
+  {
+   "name": "Clay",
+   "color": "#B8693E",
+   "smooth": 0.25
+  },
+  {
+   "name": "Coconut",
+   "color": "#6E4B2E",
+   "smooth": 0.3
+  },
+  {
+   "name": "Cloth",
+   "color": "#E6D3A8",
+   "smooth": 0.2
+  },
+  {
+   "name": "Cloud",
+   "color": "#FFF4EC",
+   "smooth": 0.1
+  },
+  {
+   "name": "Ink",
+   "color": "#2A2230",
+   "smooth": 0.3
+  },
+  {
+   "name": "Glass",
+   "color": "#BFE6F2",
+   "smooth": 0.95,
+   "alpha": 0.28
+  },
+  {
+   "name": "Water",
+   "color": "#4FA9B8",
+   "smooth": 0.9
+  },
+  {
+   "name": "Glow_Gold",
+   "color": "#FFD27A",
+   "emit": "#FFC45C",
+   "emitStrength": 2.48
+  },
+  {
+   "name": "Glow_Warm",
+   "color": "#FFC890",
+   "emit": "#FFA650",
+   "emitStrength": 1.86
+  },
+  {
+   "name": "Glow_Teal",
+   "color": "#8FF3E6",
+   "emit": "#4FF0DC",
+   "emitStrength": 1.86
+  },
+  {
+   "name": "Glow_TealDeep",
+   "color": "#1A9A90",
+   "emit": "#00C8B4",
+   "emitStrength": 1.0
+  },
+  {
+   "name": "Glow_Violet",
+   "color": "#C9A6FF",
+   "emit": "#A070FF",
+   "emitStrength": 1.86
+  },
+  {
+   "name": "Glow_Red",
+   "color": "#FF8A70",
+   "emit": "#FF4A1F",
+   "emitStrength": 2.48
+  },
+  {
+   "name": "Glow_Pink",
+   "color": "#FFB3CF",
+   "emit": "#FF6FA8",
+   "emitStrength": 1.86
+  },
+  {
+   "name": "Glow_Blue",
+   "color": "#9FCBFF",
+   "emit": "#4F9BFF",
+   "emitStrength": 1.86
+  },
+  {
+   "name": "Glow_Green",
+   "color": "#A8F5A0",
+   "emit": "#5BE36A",
+   "emitStrength": 1.86
+  },
+  {
+   "name": "Glow_White",
+   "color": "#FFFFFF",
+   "emit": "#FFF4E0",
+   "emitStrength": 2.5
+  },
+  {
+   "name": "LanternPaper",
+   "color": "#FFD9A8",
+   "emit": "#FF9C40",
+   "emitStrength": 1.6
+  },
+  {
+   "name": "Crystal",
+   "color": "#BDE7FF",
+   "emit": "#6FC8FF",
+   "emitStrength": 1.6,
+   "smooth": 0.95
+  },
+  {
+   "name": "Portal_Violet",
+   "color": "#7A4FE0",
+   "emit": "#A070FF",
+   "emitStrength": 2.5
+  },
+  {
+   "name": "Flame_Sacred",
+   "color": "#FFE0A0",
+   "emit": "#FFB030",
+   "emitStrength": 2.6,
+   "smooth": 0.9
+  },
+  {
+   "name": "MuralCanvas",
+   "color": "#FFFFFF",
+   "smooth": 0.1,
+   "texture": "Assets/_Game/Art/Textures/Mural_LanternOrder.png",
+   "flipU": true
+  },
+  {
+   "name": "NagaFire",
+   "color": "#FF7A2A",
+   "emit": "#FF5A1F",
+   "emitStrength": 3.0
+  }
+ ]
+}

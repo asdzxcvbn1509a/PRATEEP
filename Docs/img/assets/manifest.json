@@ -1,0 +1,985 @@
+{
+ "Tile_2x2": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 52,
+  "size_m": [
+   2.0,
+   2.0,
+   0.6
+  ],
+  "parts": [
+   "Tile_2x2"
+  ]
+ },
+ "Tile_4x4": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 108,
+  "size_m": [
+   4.0,
+   4.0,
+   0.6
+  ],
+  "parts": [
+   "Tile_4x4"
+  ]
+ },
+ "Tile_4x8": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 172,
+  "size_m": [
+   4.0,
+   8.0,
+   0.6
+  ],
+  "parts": [
+   "Tile_4x8"
+  ]
+ },
+ "Tile_8x8": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 268,
+  "size_m": [
+   8.0,
+   8.0,
+   0.6
+  ],
+  "parts": [
+   "Tile_8x8"
+  ]
+ },
+ "Platform_Round": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 656,
+  "size_m": [
+   6.46,
+   6.46,
+   0.7
+  ],
+  "parts": [
+   "Platform_Round"
+  ]
+ },
+ "Ramp_4x8": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 132,
+  "size_m": [
+   4.0,
+   8.0,
+   2.6
+  ],
+  "parts": [
+   "Ramp_4x8"
+  ]
+ },
+ "Ramp_4x8_Steep": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 132,
+  "size_m": [
+   4.0,
+   8.0,
+   3.4
+  ],
+  "parts": [
+   "Ramp_4x8_Steep"
+  ]
+ },
+ "Curb_4": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 144,
+  "size_m": [
+   4.12,
+   0.42,
+   0.88
+  ],
+  "parts": [
+   "Curb_4"
+  ]
+ },
+ "Water_Plane": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 512,
+  "size_m": [
+   40.0,
+   40.0,
+   0.0
+  ],
+  "parts": [
+   "Water_Plane"
+  ]
+ },
+ "Rock_A": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 80,
+  "size_m": [
+   2.64,
+   2.1,
+   1.51
+  ],
+  "parts": [
+   "Rock_A"
+  ]
+ },
+ "Rock_B": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 80,
+  "size_m": [
+   1.85,
+   2.69,
+   2.27
+  ],
+  "parts": [
+   "Rock_B"
+  ]
+ },
+ "Rock_C": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 80,
+  "size_m": [
+   4.5,
+   2.82,
+   1.5
+  ],
+  "parts": [
+   "Rock_C"
+  ]
+ },
+ "LotusPad": {
+  "category": "Nature",
+  "module": "assets_kit",
+  "tris": 164,
+  "size_m": [
+   3.17,
+   3.2,
+   0.14
+  ],
+  "parts": [
+   "LotusPad"
+  ]
+ },
+ "LotusPad_Small": {
+  "category": "Nature",
+  "module": "assets_kit",
+  "tris": 164,
+  "size_m": [
+   1.58,
+   1.6,
+   0.06
+  ],
+  "parts": [
+   "LotusPad_Small"
+  ]
+ },
+ "LotusBloom": {
+  "category": "Nature",
+  "module": "assets_kit",
+  "tris": 4764,
+  "size_m": [
+   1.19,
+   0.57,
+   1.13
+  ],
+  "parts": [
+   "LotusBloom"
+  ]
+ },
+ "LotusBud": {
+  "category": "Nature",
+  "module": "assets_kit",
+  "tris": 2520,
+  "size_m": [
+   0.46,
+   0.46,
+   0.69
+  ],
+  "parts": [
+   "LotusBud"
+  ]
+ },
+ "LotusStem": {
+  "category": "Nature",
+  "module": "assets_kit",
+  "tris": 56,
+  "size_m": [
+   0.22,
+   0.13,
+   2.51
+  ],
+  "parts": [
+   "LotusStem"
+  ]
+ },
+ "PlayerOrb": {
+  "category": "Characters",
+  "module": "assets_kit",
+  "tris": 3068,
+  "size_m": [
+   1.03,
+   1.03,
+   1.02
+  ],
+  "parts": [
+   "PlayerOrb"
+  ]
+ },
+ "Gong": {
+  "category": "Interactive",
+  "module": "assets_kit",
+  "tris": 540,
+  "size_m": [
+   3.76,
+   0.55,
+   3.12
+  ],
+  "parts": [
+   "Gong_Frame",
+   "Gong_Disc"
+  ]
+ },
+ "Jewel": {
+  "category": "Interactive",
+  "module": "assets_kit",
+  "tris": 48,
+  "size_m": [
+   0.68,
+   0.68,
+   0.61
+  ],
+  "parts": [
+   "Jewel"
+  ]
+ },
+ "Chedi_Small": {
+  "category": "Architecture",
+  "module": "assets_kit",
+  "tris": 1120,
+  "size_m": [
+   3.4,
+   3.4,
+   6.0
+  ],
+  "parts": [
+   "Chedi_Small"
+  ]
+ },
+ "Chedi_Large": {
+  "category": "Architecture",
+  "module": "assets_kit",
+  "tris": 1344,
+  "size_m": [
+   7.48,
+   7.48,
+   13.2
+  ],
+  "parts": [
+   "Chedi_Large"
+  ]
+ },
+ "Sala": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 1260,
+  "size_m": [
+   7.86,
+   7.08,
+   7.8
+  ],
+  "parts": [
+   "Sala"
+  ]
+ },
+ "SumPratu": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 402,
+  "size_m": [
+   6.1,
+   1.6,
+   9.48
+  ],
+  "parts": [
+   "SumPratu"
+  ]
+ },
+ "Seal_Barrier": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 24,
+  "size_m": [
+   3.2,
+   0.08,
+   4.35
+  ],
+  "parts": [
+   "Seal_Barrier"
+  ]
+ },
+ "Prang": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 1024,
+  "size_m": [
+   10.0,
+   10.0,
+   16.45
+  ],
+  "parts": [
+   "Prang"
+  ]
+ },
+ "TempleHall": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 1452,
+  "size_m": [
+   14.66,
+   9.88,
+   11.39
+  ],
+  "parts": [
+   "TempleHall",
+   "TempleDoor_L",
+   "TempleDoor_R"
+  ]
+ },
+ "TempleWall_4": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 104,
+  "size_m": [
+   4.06,
+   0.55,
+   1.37
+  ],
+  "parts": [
+   "TempleWall_4"
+  ]
+ },
+ "Pillar_Thai": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 94,
+  "size_m": [
+   0.9,
+   0.9,
+   4.05
+  ],
+  "parts": [
+   "Pillar_Thai"
+  ]
+ },
+ "NagaBalustrade": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 680,
+  "size_m": [
+   0.6,
+   8.71,
+   3.61
+  ],
+  "parts": [
+   "NagaBalustrade"
+  ]
+ },
+ "NagaHead": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 1240,
+  "size_m": [
+   1.42,
+   1.79,
+   3.0
+  ],
+  "parts": [
+   "NagaHead"
+  ]
+ },
+ "HongsaPole": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 800,
+  "size_m": [
+   0.9,
+   1.48,
+   6.92
+  ],
+  "parts": [
+   "HongsaPole"
+  ]
+ },
+ "Bridge_Wood": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 456,
+  "size_m": [
+   3.04,
+   10.2,
+   1.32
+  ],
+  "parts": [
+   "Bridge_Wood"
+  ]
+ },
+ "Bridge_Naga": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 532,
+  "size_m": [
+   3.21,
+   10.01,
+   1.75
+  ],
+  "parts": [
+   "Bridge_Naga"
+  ]
+ },
+ "Floodgate": {
+  "category": "Architecture",
+  "module": "assets_arch",
+  "tris": 224,
+  "size_m": [
+   6.6,
+   1.2,
+   8.1
+  ],
+  "parts": [
+   "Floodgate_Frame",
+   "Floodgate_Panel"
+  ]
+ },
+ "Pier_Wood": {
+  "category": "Environment",
+  "module": "assets_arch",
+  "tris": 360,
+  "size_m": [
+   4.0,
+   6.19,
+   2.6
+  ],
+  "parts": [
+   "Pier_Wood"
+  ]
+ },
+ "StepStone": {
+  "category": "Environment",
+  "module": "assets_arch",
+  "tris": 112,
+  "size_m": [
+   2.69,
+   2.62,
+   1.25
+  ],
+  "parts": [
+   "StepStone"
+  ]
+ },
+ "Island_S": {
+  "category": "Environment",
+  "module": "assets_arch",
+  "tris": 144,
+  "size_m": [
+   8.0,
+   8.0,
+   5.24
+  ],
+  "parts": [
+   "Island_S"
+  ]
+ },
+ "Island_M": {
+  "category": "Environment",
+  "module": "assets_arch",
+  "tris": 252,
+  "size_m": [
+   13.95,
+   13.96,
+   7.74
+  ],
+  "parts": [
+   "Island_M"
+  ]
+ },
+ "Island_L": {
+  "category": "Environment",
+  "module": "assets_arch",
+  "tris": 396,
+  "size_m": [
+   21.95,
+   22.01,
+   11.85
+  ],
+  "parts": [
+   "Island_L"
+  ]
+ },
+ "Tree_Bodhi": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 460,
+  "size_m": [
+   6.6,
+   5.95,
+   8.03
+  ],
+  "parts": [
+   "Tree_Bodhi"
+  ]
+ },
+ "Tree_Frangipani": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 5524,
+  "size_m": [
+   3.81,
+   3.52,
+   3.91
+  ],
+  "parts": [
+   "Tree_Frangipani"
+  ]
+ },
+ "Bush": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 80,
+  "size_m": [
+   2.28,
+   1.59,
+   1.12
+  ],
+  "parts": [
+   "Bush"
+  ]
+ },
+ "Reeds": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 292,
+  "size_m": [
+   0.73,
+   1.26,
+   1.9
+  ],
+  "parts": [
+   "Reeds"
+  ]
+ },
+ "Bamboo_Clump": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 1664,
+  "size_m": [
+   2.76,
+   2.83,
+   6.4
+  ],
+  "parts": [
+   "Bamboo_Clump"
+  ]
+ },
+ "Bamboo_Wall": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 552,
+  "size_m": [
+   4.1,
+   0.23,
+   2.65
+  ],
+  "parts": [
+   "Bamboo_Wall"
+  ]
+ },
+ "Grass_Tuft": {
+  "category": "Nature",
+  "module": "assets_props",
+  "tris": 72,
+  "size_m": [
+   0.61,
+   0.62,
+   0.66
+  ],
+  "parts": [
+   "Grass_Tuft"
+  ]
+ },
+ "Cloud_A": {
+  "category": "Environment",
+  "module": "assets_props",
+  "tris": 400,
+  "size_m": [
+   8.97,
+   5.66,
+   4.07
+  ],
+  "parts": [
+   "Cloud_A"
+  ]
+ },
+ "Cloud_B": {
+  "category": "Environment",
+  "module": "assets_props",
+  "tris": 240,
+  "size_m": [
+   6.43,
+   3.56,
+   2.71
+  ],
+  "parts": [
+   "Cloud_B"
+  ]
+ },
+ "KhomLoi": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 246,
+  "size_m": [
+   0.92,
+   0.87,
+   1.0
+  ],
+  "parts": [
+   "KhomLoi"
+  ]
+ },
+ "KhomLanna": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 272,
+  "size_m": [
+   0.72,
+   0.72,
+   1.86
+  ],
+  "parts": [
+   "KhomLanna"
+  ]
+ },
+ "Krathong": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 1896,
+  "size_m": [
+   0.76,
+   0.73,
+   0.53
+  ],
+  "parts": [
+   "Krathong"
+  ]
+ },
+ "Signboard": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 96,
+  "size_m": [
+   2.35,
+   0.56,
+   2.38
+  ],
+  "parts": [
+   "Signboard"
+  ]
+ },
+ "Tung": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 120,
+  "size_m": [
+   1.22,
+   0.12,
+   5.6
+  ],
+  "parts": [
+   "Tung"
+  ]
+ },
+ "Pedestal": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 36,
+  "size_m": [
+   1.45,
+   1.45,
+   1.2
+  ],
+  "parts": [
+   "Pedestal"
+  ]
+ },
+ "Portal_Ring": {
+  "category": "Props",
+  "module": "assets_props",
+  "tris": 1984,
+  "size_m": [
+   4.16,
+   0.35,
+   4.16
+  ],
+  "parts": [
+   "Portal_Ring"
+  ]
+ },
+ "PressurePlate": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 56,
+  "size_m": [
+   1.7,
+   1.7,
+   0.12
+  ],
+  "parts": [
+   "PressurePlate"
+  ]
+ },
+ "LotusSwitch": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 1264,
+  "size_m": [
+   1.5,
+   1.5,
+   0.62
+  ],
+  "parts": [
+   "LotusSwitch"
+  ]
+ },
+ "SilaStone": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 236,
+  "size_m": [
+   1.76,
+   1.76,
+   1.6
+  ],
+  "parts": [
+   "SilaStone"
+  ]
+ },
+ "SacredFlame": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 1064,
+  "size_m": [
+   0.49,
+   0.51,
+   1.05
+  ],
+  "parts": [
+   "SacredFlame"
+  ]
+ },
+ "CheckpointLamp": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 256,
+  "size_m": [
+   0.9,
+   0.9,
+   1.72
+  ],
+  "parts": [
+   "CheckpointLamp_Base",
+   "CheckpointLamp_Flame"
+  ]
+ },
+ "PrateepAltar": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 2328,
+  "size_m": [
+   3.42,
+   3.42,
+   2.05
+  ],
+  "parts": [
+   "PrateepAltar"
+  ]
+ },
+ "RoyalBarge": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 862,
+  "size_m": [
+   3.16,
+   17.59,
+   6.17
+  ],
+  "parts": [
+   "RoyalBarge"
+  ]
+ },
+ "NagaWell": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 736,
+  "size_m": [
+   3.5,
+   3.5,
+   1.07
+  ],
+  "parts": [
+   "NagaWell"
+  ]
+ },
+ "WaterClock": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 1150,
+  "size_m": [
+   3.0,
+   3.0,
+   5.6
+  ],
+  "parts": [
+   "WaterClock"
+  ]
+ },
+ "Kala": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 168,
+  "size_m": [
+   0.8,
+   0.78,
+   0.26
+  ],
+  "parts": [
+   "Kala"
+  ]
+ },
+ "CounterweightTower": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 482,
+  "size_m": [
+   11.3,
+   2.97,
+   13.09
+  ],
+  "parts": [
+   "CounterweightTower",
+   "Tower_Shelf",
+   "GoldenBell",
+   "BellAltar"
+  ]
+ },
+ "WindVent": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 672,
+  "size_m": [
+   2.8,
+   2.8,
+   0.22
+  ],
+  "parts": [
+   "WindVent"
+  ]
+ },
+ "MuralFrame": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 86,
+  "size_m": [
+   3.52,
+   0.16,
+   2.76
+  ],
+  "parts": [
+   "MuralFrame"
+  ]
+ },
+ "LanternStone": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 470,
+  "size_m": [
+   3.2,
+   3.2,
+   2.35
+  ],
+  "parts": [
+   "LanternStone"
+  ]
+ },
+ "FlamePedestal": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 1424,
+  "size_m": [
+   1.1,
+   1.1,
+   1.68
+  ],
+  "parts": [
+   "FlamePedestal"
+  ]
+ },
+ "Seal_Emblem": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 1408,
+  "size_m": [
+   1.0,
+   0.11,
+   1.0
+  ],
+  "parts": [
+   "Seal_Emblem"
+  ]
+ },
+ "Fireball": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 354,
+  "size_m": [
+   1.03,
+   1.04,
+   1.77
+  ],
+  "parts": [
+   "Fireball"
+  ]
+ },
+ "LampChimney": {
+  "category": "Interactive",
+  "module": "assets_interactive",
+  "tris": 406,
+  "size_m": [
+   2.56,
+   2.56,
+   2.35
+  ],
+  "parts": [
+   "LampChimney"
+  ]
+ },
+ "Decal_Strip": {
+  "category": "Environment",
+  "module": "assets_kit",
+  "tris": 2,
+  "size_m": [
+   1.2,
+   3.6,
+   0.0
+  ],
+  "parts": [
+   "Decal_Strip"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+# Unity
+Prateep/[Ll]ibrary/
+Prateep/[Tt]emp/
+Prateep/[Oo]bj/
+Prateep/[Ll]ogs/
+Prateep/[Uu]ser[Ss]ettings/
+Prateep/*.csproj
+Prateep/*.sln
+Prateep/*.slnx
+Prateep/.vs/
+*.pidb.meta
+*.pdb.meta
+# Builds / exports
+Build/
+*.unitypackage
+# Blender backups
+*.blend1
+*.blend2
+# Video renders (large)
+Trailer/shots/
+Trailer/shots_animatic/
+# OS / local
+.claude/settings.local.json
+Thumbs.db
+.DS_Store
+
+# Final videos (too big for GitHub; share via YouTube/Drive/Releases)
+Trailer/*.mp4
+Tutorial/*.mp4
+Tutorial/rec/
